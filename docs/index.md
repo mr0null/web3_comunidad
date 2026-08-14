@@ -14,6 +14,7 @@ compartida por la comunidad.
 ## Mundo cripto
 
 - Documental "Cryptopia": https://youtu.be/_C0kRxxzzD8?si=Ivdp4OFuLj0YSxdQ
+- Solow: https://www.aprendecripto.org/
 
 ## Ethereum
 
@@ -21,6 +22,7 @@ compartida por la comunidad.
 
 ## Programación
 
+- Introduccion a la programación por ETH KIPU: https://www.youtube.com/playlist?list=PL_r-IuCAlAec2p8wZo7ZFnDNEGRPWQ0xn
 - Curso introductorio a Python por Cisco Netacad: https://www.netacad.com/es/courses/python-essentials-1?courseLang=es-XL
 
 ## Academias web
