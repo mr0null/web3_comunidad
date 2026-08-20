@@ -13,8 +13,10 @@ compartida por la comunidad.
 
 ## Mundo cripto
 
+- Banking on Bitcoin: https://www.youtube.com/watch?v=Y_wNZDt-ra0
 - Documental "Cryptopia": https://youtu.be/_C0kRxxzzD8?si=Ivdp4OFuLj0YSxdQ
 - Solow: https://www.aprendecripto.org/
+- ¿Cómo funciona la minería?: https://www.youtube.com/watch?v=3oqGFle_Hwk
 
 ## Ethereum
 
@@ -29,3 +31,7 @@ compartida por la comunidad.
 
 - Cisco Netacad (Cursos gratuitos y certificaciones oficiales): 
 https://www.netacad.com
+
+## Noticias
+
+- Coingecko, publicación sobre compañías mineras: https://www.coingecko.com/research/publications/top-bitcoin-mining-companies
