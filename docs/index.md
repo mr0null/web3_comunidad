@@ -21,6 +21,8 @@ compartida por la comunidad.
 ## Ethereum
 
 - [Ethereum.org](https://ethereum.org/)
+- Inspector de criptomonedas: https://etherscan.io/
+- Lista de nodos públicos: https://chainlist.org/
 
 ## Programación
 
