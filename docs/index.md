@@ -23,6 +23,7 @@ compartida por la comunidad.
 - [Ethereum.org](https://ethereum.org/)
 - Inspector de criptomonedas: https://etherscan.io/
 - Lista de nodos públicos: https://chainlist.org/
+- Roostock: https://rootstock.io/es/
 
 ## Programación
 
