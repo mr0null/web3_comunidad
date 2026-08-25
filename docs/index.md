@@ -41,10 +41,12 @@ https://www.netacad.com
 
 ## Transcripciones IA
 
-- Clase 1 11/08: https://app.notion.com/p/Introducci-n-a-Ethereum-y-Solidity-3b9aecd2b5db8165b441c5cbf0b05a7d?source=copy_link
+- Clase 01 11/08: https://app.notion.com/p/Introducci-n-a-Ethereum-y-Solidity-3b9aecd2b5db8165b441c5cbf0b05a7d?source=copy_link
 
-- Clase 2 13/08: https://app.notion.com/p/Introducci-n-a-Ethereum-y-Solidity-3bbaecd2b5db80c7a88fcf53e25fb80f?source=copy_link
+- Clase 02 13/08: https://app.notion.com/p/Introducci-n-a-Ethereum-y-Solidity-3bbaecd2b5db80c7a88fcf53e25fb80f?source=copy_link
 
-- Clase 3 18/08: https://app.notion.com/p/Introducci-n-a-Ethereum-y-Solidity-3c0aecd2b5db8174a72aff5719b2b990?source=copy_link
+- Clase 03 18/08: https://app.notion.com/p/Introducci-n-a-Ethereum-y-Solidity-3c0aecd2b5db8174a72aff5719b2b990?source=copy_link
 
-- Clase 4 20/08: https://app.notion.com/p/Introducci-n-a-Ethereum-y-Solidity-3c2aecd2b5db81e09382d7c8e1cb1fbd?source=copy_link
+- Clase 04 20/08: https://app.notion.com/p/Introducci-n-a-Ethereum-y-Solidity-3c2aecd2b5db81e09382d7c8e1cb1fbd?source=copy_link
+
+- Clase 05 25/08: https://app.notion.com/p/Introducci-n-a-Ethereum-y-Solidity-3c7aecd2b5db8006a596d999b8ad2b72?source=copy_link
