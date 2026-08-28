@@ -17,6 +17,7 @@ compartida por la comunidad.
 - Documental "Cryptopia": https://youtu.be/_C0kRxxzzD8?si=Ivdp4OFuLj0YSxdQ
 - Solow: https://www.aprendecripto.org/
 - ¿Cómo funciona la minería?: https://www.youtube.com/watch?v=3oqGFle_Hwk
+- Medio de comunicación descentralizado y anónimo especializado en el análisis de hackeos, vulnerabilidades y fallos de seguridad en el ecosistema de las finanzas descentralizadas (DeFi) y las criptomonedas: https://rekt.news/es
 
 ## Ethereum
 
@@ -24,6 +25,8 @@ compartida por la comunidad.
 - Inspector de criptomonedas: https://etherscan.io/
 - Lista de nodos públicos: https://chainlist.org/
 - Roostock: https://rootstock.io/es/
+- OpenZeppelin Contracts (Librería de contratos inteligentes modulares, reutilizables y seguros para la red Ethereum, escritos en Solidity: https://docs.openzeppelin.com/contracts
+
 
 ## Programación
 
@@ -50,3 +53,5 @@ https://www.netacad.com
 - Clase 04 20/08: https://app.notion.com/p/Introducci-n-a-Ethereum-y-Solidity-3c2aecd2b5db81e09382d7c8e1cb1fbd?source=copy_link
 
 - Clase 05 25/08: https://app.notion.com/p/Introducci-n-a-Ethereum-y-Solidity-3c7aecd2b5db8006a596d999b8ad2b72?source=copy_link
+
+- Clase 06 27/08: https://app.notion.com/p/Introducci-n-a-Ethereum-y-Solidity-3c9aecd2b5db80eca45dd68abf2af6ec?source=copy_link
