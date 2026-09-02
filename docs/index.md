@@ -7,9 +7,19 @@ compartida por la comunidad.
 
 # Recursos
 
+## Wallets
+
+- Metamask: https://metamask.io/
+    - Extension firefox: https://addons.mozilla.org/en-US/firefox/addon/ether-metamask/
+    - Extension chromium: https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn
+
 ## Web3
 
 - Video ¿Qué es Web3? por Cryptopedia: https://www.youtube.com/watch?v=qrPxnIcDKyQ
+
+## Testnets
+
+- SepoliaETH gratis: https://cloud.google.com/application/web3/faucet/ethereum/sepolia
 
 ## Mundo cripto
 
@@ -55,3 +65,6 @@ https://www.netacad.com
 - Clase 05 25/08: https://app.notion.com/p/Introducci-n-a-Ethereum-y-Solidity-3c7aecd2b5db8006a596d999b8ad2b72?source=copy_link
 
 - Clase 06 27/08: https://app.notion.com/p/Introducci-n-a-Ethereum-y-Solidity-3c9aecd2b5db80eca45dd68abf2af6ec?source=copy_link
+
+- Clase 07 01/09: https://app.notion.com/p/Introducci-n-a-Ethereum-y-Solidity-3ceaecd2b5db8039941efbd101a35d06?source=copy_link
+
