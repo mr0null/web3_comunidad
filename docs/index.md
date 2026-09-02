@@ -13,13 +13,12 @@ compartida por la comunidad.
     - Extension firefox: https://addons.mozilla.org/en-US/firefox/addon/ether-metamask/
     - Extension chromium: https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn
 
+## Testnet
+- SepoliaETH gratis: https://cloud.google.com/application/web3/faucet/ethereum/sepolia
+
 ## Web3
 
 - Video ¿Qué es Web3? por Cryptopedia: https://www.youtube.com/watch?v=qrPxnIcDKyQ
-
-## Testnets
-
-- SepoliaETH gratis: https://cloud.google.com/application/web3/faucet/ethereum/sepolia
 
 ## Mundo cripto
 
