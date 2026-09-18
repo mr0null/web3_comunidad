@@ -52,6 +52,8 @@ Acá vamos a recopilar recursos, cursos, herramientas y otra información compar
 
 * Chainlist — Lista de redes y nodos públicos: https://chainlist.org/
 
+* L2BEAT — Observatorio técnico del ecosistema Ethereum: https://l2beat.com/
+
 ### Wallets
 
 * MetaMask: https://metamask.io/
@@ -75,6 +77,9 @@ Acá vamos a recopilar recursos, cursos, herramientas y otra información compar
 
 * CoinGecko — Publicación sobre compañías mineras de Bitcoin: https://www.coingecko.com/research/publications/top-bitcoin-mining-companies
 
+### Noticias
+* AAVE wETH Exploit — https://www.forbes.com/sites/digital-assets/2026/04/18/withdraw-now-inside-aaves-sudden-200m-bad-debt-crisis/
+
 # Clases
 
 ## Introducción a Ethereum y Solidity
@@ -97,3 +102,9 @@ Acá vamos a recopilar recursos, cursos, herramientas y otra información compar
 * Clase 07 — 01/09: https://app.notion.com/p/Introducci-n-a-Ethereum-y-Solidity-3ceaecd2b5db8039941efbd101a35d06?source=copy_link
 
 * Clase 08 — 03/09: https://app.notion.com/p/Introducci-n-a-Ethereum-y-Solidity-3d0aecd2b5db8039bd77d16cf4436d7c?source=copy_link
+
+* Clase 10 — 10/09: https://app.notion.com/p/Introducci-n-a-Ethereum-y-Solidity-3d7aecd2b5db8015923ffd176e79214c?source=copy_link
+
+* Clase 11 — 15/09: https://app.notion.com/p/Introducci-n-a-Ethereum-y-Solidity-3dcaecd2b5db80359672c90d5f4ed437?source=copy_link
+
+* Clase 12 — 17/09: https://app.notion.com/p/Introducci-n-a-Ethereum-y-Solidity-3deaecd2b5db81c0a1b9d19e4a46a1ca?source=copy_link
