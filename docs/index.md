@@ -40,12 +40,16 @@ Acá vamos a recopilar recursos, cursos, herramientas y otra información compar
 
 * Ethereum Improvement Proposals (EIPs): https://eips.ethereum.org/
 
+* EIPs GitHub: https://github.com/ethereum/EIPs
+
+* Mas EIPs: https://ethereum-magicians.org/c/eips
+
 * Rootstock: https://rootstock.io/es/
 
 ### Solidity y contratos inteligentes
 
 * OpenZeppelin Contracts — Librería de contratos inteligentes modulares, reutilizables y seguros para la red Ethereum, escritos en Solidity: https://docs.openzeppelin.com/contracts
-
+* Layout of a Solidity Source File: https://docs.soliditylang.org/en/v0.8.37/layout-of-source-files.html
 ### Exploradores y herramientas
 
 * Etherscan — Explorador de la red Ethereum: https://etherscan.io/
